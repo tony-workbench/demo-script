@@ -1,0 +1,55 @@
+{
+  "name": "Demo Script",
+  "accent": "#3446ad",
+  "category": "Video / Pre-production",
+  "title": "From readme to recording",
+  "description": "Pick a running time. Plan each shot around the actual words in your documentation.",
+  "go": "Build shot list",
+  "port": 8311,
+  "fields": [
+    [
+      "readme",
+      "README · paste or load a file",
+      "area",
+      "# Pine Studio\n## Features\n- Open the appointment calendar.\n- Add two customers to the waitlist.\n- Release an appointment to the next guest.\n- Review the new booking.\n- Export the appointment list.\n## Roadmap\n- Send automatic text reminders."
+    ],
+    [
+      "seconds",
+      "Target · seconds",
+      "number",
+      "150"
+    ],
+    [
+      "rate",
+      "Reading speed · WPM",
+      "number",
+      "130"
+    ],
+    [
+      "audience",
+      "Audience",
+      [
+        "Developers",
+        "Customers"
+      ],
+      "Customers"
+    ],
+    [
+      "mode",
+      "Line selection",
+      [
+        "Local",
+        "Gemini"
+      ],
+      "Local"
+    ],
+    [
+      "plan",
+      "Shot overrides · line | minimum seconds | action",
+      "area",
+      "",
+      "3|15|Open Calendar\n4|30|Add two guests"
+    ]
+  ],
+  "id": "demo-script"
+}
